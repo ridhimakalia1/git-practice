@@ -1,2 +1,3 @@
 a= "Hello"
 b= " This is helper1"
+c= "git practice"
